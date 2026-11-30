@@ -1,3 +1,5 @@
+# Autor: Maciej Grochowski, nr albumu 66190
+
 """Porównanie modeli regresyjnych i diagnostyka na zbiorze diabetes.
 
 Uruchomienie z samym plikiem (Python 3.11+):
