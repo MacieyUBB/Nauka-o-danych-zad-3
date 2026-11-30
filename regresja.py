@@ -1,4 +1,12 @@
-"""Porównanie modeli regresyjnych i diagnostyka na zbiorze diabetes."""
+"""Porównanie modeli regresyjnych i diagnostyka na zbiorze diabetes.
+
+Uruchomienie z samym plikiem (Python 3.11+):
+    python -m pip install numpy scipy scikit-learn matplotlib statsmodels torch
+    python .\\regresja.py
+
+Nie jest wymagany plik requirements.txt ani osobne pobieranie zbioru danych.
+Wykresy i pliki CSV są zapisywane obok skryptu.
+"""
 
 from __future__ import annotations
 
