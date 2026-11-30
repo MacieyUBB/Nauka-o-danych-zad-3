@@ -4,6 +4,9 @@ Uruchomienie z samym plikiem (Python 3.11+):
     python -m pip install numpy scipy scikit-learn matplotlib statsmodels torch
     python .\\regresja.py
 
+Pełny projekt (README.md, README.txt, requirements.txt, wykresy i wyniki CSV):
+https://github.com/MacieyUBB/Nauka-o-danych-zad-3
+
 Nie jest wymagany plik requirements.txt ani osobne pobieranie zbioru danych.
 Wykresy i pliki CSV są zapisywane obok skryptu.
 """
